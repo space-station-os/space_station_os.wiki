@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the **Space Station OS (SSOS)** Wiki — your starting point for understanding, simulating, and contributing to our open-source platform for intelligent space station operations.
 
 SSOS treats the space station as both a smart habitat and a robotic system. It unifies the development, simulation, and real-time control of subsystems such as life support, guidance and navigation, power, thermal control, communication, and ground operations.
@@ -24,43 +22,53 @@ Learn more about the mission and design philosophy at [spacestationos.com](https
 
 ## 2. Getting Started
 
-If you're new, follow the [Getting Started Guide](https://github.com/space-station-os/space_station_os/blob/feature/83-eclss/README.md) to:
+If you're new, follow the [Getting Started Guide](https://github.com/space-station-os/space_station_os/wiki/GettingStarted) to:
 
 - Install ROS 2 Humble and required dependencies
-- Build the workspace using `colcon`
-- Launch your first simulation using `HumanSimGui`
+- Build the workspace 
 - Understand the structure of the system and subsystems
-
 ---
-
 ## 3. Integrated Subsystems
 
-SSOS includes the following core subsystems, each documented in its own section:
+<img width="725" height="380" alt="Subsystem Overview Diagram" src="https://github.com/user-attachments/assets/0f30e819-958c-46c3-9680-49ef1d2f49d9" />
 
-### **[Technical Overview](#)**  
-A high-level summary of all core subsystems and how they interact inside SSOS.
+Space Station OS is built around a set of modular subsystems, each responsible for a critical domain of space station operations. These components communicate via ROS 2 interfaces and work together to simulate realistic, autonomous behavior.
 
-### **[GNC (Guidance, Navigation & Control)](#)**  
-- Overview of GNC control logic and orientation algorithms  
-- Topics and services used for control and feedback  
-- Use case and sample simulation launch
-
-### **[EPS (Electrical Power System)](#)**  
-- Description of power flow, solar input, and load balancing  
-- ROS 2 topics/services for monitoring and switching  
-- Example scenarios and testable demos
-
-### **[ECLSS (Environmental Control & Life Support)](#)**  
-- Air revitalization, water recovery, and oxygen generation  
-- Subsystem actions, services, and crew modeling  
-- GUI demo using `HumanSimGui`
-
-### **[Ground Station](#)**  
-- Explanation of mission control integration  
-- How SSOS interfaces with ground ops  
-- How to run and use the Ground Station GUI
+Each subsystem has its own documentation page, including architecture, interfaces, use cases, and simulation demos.
 
 ---
+
+### **[GNC – Guidance, Navigation & Control](#)**  
+Handles spacecraft attitude and trajectory control. Includes control loops, feedback estimation, and RViz-based visualization.
+
+→ Learn how GNC maintains orientation and responds to dynamic events.
+
+---
+
+### **[EPS – Electrical Power System](#)**  
+Simulates solar energy collection, power distribution, and system-level load balancing.
+
+→ Explore how EPS manages charging cycles and subsystem energy demands.
+
+---
+
+### **[ECLSS – Environmental Control & Life Support](#)**  
+Models crew-relevant systems like air revitalization, oxygen generation, and water recovery.
+
+→ Simulate real-time crew interaction using the `HumanSimGui` interface.
+
+---
+
+### **[Ground Station](#)**  
+Acts as a mission control interface for sending commands and receiving telemetry.
+
+→ See how the Ground Station GUI supports operations and testing from a ground perspective.
+
+---
+
+> Each page includes technical details, ROS 2 topics/services/actions, and a demo you can run locally.
+```
+
 
 ## 4. How to Contribute
 
