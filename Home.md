@@ -71,8 +71,6 @@ Acts as a mission control interface for sending commands and receiving telemetry
 ---
 
 > Each page includes technical details, ROS 2 topics/services/actions, and a demo you can run locally.
-```
-
 
 ## 4. How to Contribute
 
