@@ -1,3 +1,7 @@
+
+<img width="1725" height="685" alt="image" src="https://github.com/user-attachments/assets/862659f9-549a-47e8-96be-d50f2fa3419e" />
+
+
 Welcome to the **Space Station OS (SSOS)** Wiki — your starting point for understanding, simulating, and contributing to our open-source platform for intelligent space station operations.
 
 SSOS treats the space station as both a smart habitat and a robotic system. It unifies the development, simulation, and real-time control of subsystems such as life support, guidance and navigation, power, thermal control, communication, and ground operations.
