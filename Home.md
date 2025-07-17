@@ -1,5 +1,7 @@
+<div align="center">
+  <img width="1262" height="418" alt="image" src="https://github.com/user-attachments/assets/2b4ebe1a-d1e9-4dba-8d63-75f38ffe3953" />
+</div>
 
-<img width="1725" height="685" alt="image" src="https://github.com/user-attachments/assets/862659f9-549a-47e8-96be-d50f2fa3419e" />
 
 
 Welcome to the **Space Station OS (SSOS)** Wiki — your starting point for understanding, simulating, and contributing to our open-source platform for intelligent space station operations.
