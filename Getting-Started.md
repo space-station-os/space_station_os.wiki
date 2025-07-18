@@ -9,7 +9,7 @@ Use this method if you want to modify or contribute to the codebase.
 
 * **OS:** Ubuntu 22.04
 * **ROS 2:** Humble Hawksbill (Desktop)
-* **Tools:** `colcon`, `rosdep`, `vcstool`, and optionally Docker
+
 
 Refer to the [[ROS 2 Humble installation guide](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html) if ROS 2 is not already installed.
 
