@@ -22,13 +22,11 @@ Visit our official website for a detailed overview: [https://spacestationos.com]
 - Seamless simulation-to-flight architecture
 - Built-in FDIR (Fault Detection, Isolation, and Recovery)
 
-Learn more about the mission and design philosophy at [spacestationos.com](https://spacestationos.com).
-
 ---
 
 ## 2. Getting Started
 
-If you're new, follow the [Getting Started Guide](https://github.com/space-station-os/space_station_os/wiki/GettingStarted) to:
+If you're new, follow the [Getting Started Guide](https://github.com/space-station-os/space_station_os/wiki/Getting-Started) to:
 
 - Install ROS 2 Humble and required dependencies
 - Build the workspace 
