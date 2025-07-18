@@ -1,5 +1,5 @@
 ### ONBOARDING 
-Welcome to the Space Station OS (SSOS) onboarding guide. This page walks you through installing SSOS using either Docker (recommended) or building from source.
+Welcome to the Space Station OS (SSOS) onboarding guide. This page walks you through installing SSOS using either Docker or building from source.
 
 ##  Build from Source (RECOMMENDED)
 
