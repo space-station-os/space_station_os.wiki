@@ -1,7 +1,49 @@
 ### ONBOARDING 
 Welcome to the Space Station OS (SSOS) onboarding guide. This page walks you through installing SSOS using either Docker (recommended) or building from source.
 
-##  Quick Start with Docker (Recommended)
+##  Build from Source (RECOMMENDED)
+
+Use this method if you want to modify or contribute to the codebase.
+
+### Prerequisites
+
+* **OS:** Ubuntu 22.04
+* **ROS 2:** Humble Hawksbill (Desktop)
+* **Tools:** `colcon`, `rosdep`, `vcstool`, and optionally Docker
+
+Refer to the [[ROS 2 Humble installation guide](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html) if ROS 2 is not already installed.
+
+---
+
+### 1. Create a ROS 2 workspace
+
+```bash
+mkdir -p ~/ssos_ws/src
+cd ~/ssos_ws/src
+```
+
+### 2. Clone the repository
+
+```bash
+git clone https://github.com/space-station-os/space_station_os.git
+cd space_station_os
+```
+
+### 3. Build the workspace
+
+```bash
+cd ~/ssos_ws
+colcon build --symlink-install
+source install/setup.bash
+```
+
+> Remember to source the workspace each time you open a new terminal ( or just add the workspace to your .bashrc)
+
+```bash
+source ~/ssos_ws/install/setup.bash
+```
+
+##  Quick Start with Docker
 
 Skip setup and run a fully pre-configured ROS 2 environment in seconds using Docker.
 
@@ -87,47 +129,3 @@ This gives you the same fully working environment without needing credentials.
 
 > No ROS 2 installation required. Once inside the container, you're ready to explore Space Station OS.
 ---
-
-##  Build from Source (Developer Setup)
-
-Use this method if you want to modify or contribute to the codebase.
-
-### Prerequisites
-
-* **OS:** Ubuntu 22.04
-* **ROS 2:** Humble Hawksbill (Desktop)
-* **Tools:** `colcon`, `rosdep`, `vcstool`, and optionally Docker
-
-Refer to the [[ROS 2 Humble installation guide](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html) if ROS 2 is not already installed.
-
----
-
-### 1. Create a ROS 2 workspace
-
-```bash
-mkdir -p ~/ssos_ws/src
-cd ~/ssos_ws/src
-```
-
-### 2. Clone the repository
-
-```bash
-git clone https://github.com/space-station-os/space_station_os.git
-cd space_station_os
-```
-
-### 3. Build the workspace
-
-```bash
-cd ~/ssos_ws
-colcon build --symlink-install
-source install/setup.bash
-```
-
-> Remember to source the workspace each time you open a new terminal ( or just add the workspace to your .bashrc)
-
-```bash
-source ~/ssos_ws/install/setup.bash
-```
-
-
