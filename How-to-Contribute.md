@@ -1,5 +1,3 @@
-# How to Contribute
-
 _Last updated: 2025-07-20_
 
 This document outlines how to contribute to the Space Station OS (SSOS) project.
