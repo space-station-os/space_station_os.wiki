@@ -11,3 +11,4 @@
   - [Thermal Control System](Thermal-Control)
   - [Communication System](Communication)
 - [How to Contribute](How-to-Contribute)
+- [Code of Conduct](Code-of-Conduct)
