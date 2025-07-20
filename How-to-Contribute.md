@@ -129,7 +129,7 @@ SSOS is currently in a proof-of-concept phase. While automated testing and CI ar
 - C++ logic may use `gtest` for isolated functions
 - ROS 2 users may prefer `launch_test`, `pytest` with `rclpy`, or `NodeTester`
 
-### 5.2 Integration and System Testing
+### 4.2 Integration and System Testing
 
 - ROS nodes and hardware code should be validated using:
   - Simulation
@@ -137,7 +137,7 @@ SSOS is currently in a proof-of-concept phase. While automated testing and CI ar
   - Manual procedures
 - Cover full use-case behavior and edge conditions
 
-### 5.3 CI Integration
+### 4.3 CI Integration
 
 - GitHub Actions or other CI systems do not run tests unless explicitly configured
 - Test automation will be added as the project matures
@@ -145,16 +145,15 @@ SSOS is currently in a proof-of-concept phase. While automated testing and CI ar
 
 ---
 
-## 6. Technical Meetings
+## 5. Technical Meetings
 
 We hold a bi-weekly SSOS Technical Meeting to discuss current development and roadmap planning.
 
-### 6.1 Schedule
+### 5.1 Schedule
 
-- **Every other Tuesday**
-- **12:00 AM – 1:00 AM JST** (**3:00 PM – 4:00 PM UTC** on the previous Monday)
+-　12am (midnight) – 1am **JST** every other Tuesday / 3pm – 4pm **UTC** every other Monday
 
-### 6.2 Participation
+### 5.2 Participation
 
 - Google Meet link: https://meet.google.com/itu-kfgd-hee  
   *(Joining requires approval)*
@@ -163,7 +162,7 @@ We hold a bi-weekly SSOS Technical Meeting to discuss current development and ro
 
 ---
 
-## 7. Contact
+## 6. Contact
 
 If you have questions or ideas, please contact the maintainers or raise an issue with the `meta` label.  
 You may also reach out to:  
