@@ -83,8 +83,9 @@ SSOS GNC currently supports:
 - 6-DOF rigid body simulation
 - Thruster-based actuation
 - PID-based attitude controllers
-- Initial orbital mechanics integration (under development)
-- ROS 2 and/or cFS integration via bridge
+- GNC Sensor modeling
+- Orbital mechanics integration (under development)
+- Rendezvous and Docking from/to another visiting vehicle (TODO)
 
 In future versions, orbital estimation (e.g., sun vector, Earth horizon, eclipse prediction) will become a key output of the GNC system, supporting downstream systems such as:
 
