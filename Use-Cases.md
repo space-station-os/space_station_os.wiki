@@ -40,6 +40,7 @@ Each subsystem supports multiple interaction modes for different user types: Gen
 * **User:** Simple GUI to simulate crew needs.
 * **Developer:** Full access to control parameters and states.
 * **Astronaut:** Limited interface for anomaly handling (FDIR in development).
+* **Operator:** Monitor real-time status, configure thresholds.
 
 ### 2.2 Guidance, Navigation, and Control (GNC)
 
