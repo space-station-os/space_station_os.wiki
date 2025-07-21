@@ -86,7 +86,7 @@ Each subsystem supports multiple interaction modes for different user types: Gen
 
 ## 3. Future Extensions
 
-* Add AI/autonomy-based planning and anomaly response tools.
+* Add SpaceStation wide simulation setup for various use cases
 * Extend subsystems with deeper modeling and GUI integration.
 
 ---
