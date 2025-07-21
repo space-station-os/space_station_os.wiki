@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Mission Statement](Mission-Statement)
 - [Getting Started](Getting-Started)
+- [Use Cases](Use-Cases) 
 - [Integrated Subsystems](Integrated-Subsystems)
   - [Ground Station](Ground-Station)
   - [Guidance, Navigation & Control (GNC)](GNC)
