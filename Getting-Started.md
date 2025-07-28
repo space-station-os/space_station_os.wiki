@@ -72,7 +72,14 @@ If the image fails to pull or you're working offline:
 git clone https://github.com/space-station-os/space_station_os.git
 cd space_station_os
 docker build -t space_station_os:latest -f docker/ros2-dev/Dockerfile .
-docker run -it --rm space_station_os: latest
+docker run -it --rm \
+  --env="DISPLAY=$DISPLAY" \
+  --env="QT_X11_NO_MITSHM=1" \
+  --env="LIBGL_ALWAYS_SOFTWARE=1" \
+  --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" \
+  --network=host \
+  space_station_os:latest
+
 ```
 
 ---
