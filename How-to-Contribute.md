@@ -123,11 +123,13 @@ SSOS is currently in a proof-of-concept phase. While automated testing and CI ar
 
 ### 4.1 Unit Testing
 
-- Frameworks like `pytest` or `Google Test` are optional
+- Frameworks like `pytest` or `Google Test` are optional +)
 - Manual testing or log-based verification is acceptable
 - Code should be structured in a modular and testable way
 - C++ logic may use `gtest` for isolated functions
 - ROS 2 users may prefer `launch_test`, `pytest` with `rclpy`, or `NodeTester`
+
+    +) While automated testing is currently optional, contributors are strongly encouraged to include automated tests for any new functionality. In future phases, automated testing will become mandatory for core packages. 
 
 ### 4.2 Integration and System Testing
 
