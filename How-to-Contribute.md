@@ -1,4 +1,4 @@
-_Last updated: 2025-07-20_
+_Last updated: 2025-08-14_
 
 This document outlines how to contribute to the Space Station OS (SSOS) project.
 
@@ -114,6 +114,13 @@ Space Station OS is currently being developed using ROS 2 as its integration fra
 - Use branches for all development
 - Base all changes on a tracked GitHub issue
 - Refer to the central backlog for tracking and coordination
+
+### 3.3 Using the [WIP] Tag for Incomplete Pull Requests
+
+- If your pull request is not yet ready for review or merging, please indicate this by adding the [WIP] tag at the beginning of the pull request title.
+This helps reviewers avoid starting a review before the work is complete, and makes it clear that the PR is still in progress.
+
+Once the changes are ready for review, remove the [WIP] tag and update the description accordingly.
 
 ---
 
