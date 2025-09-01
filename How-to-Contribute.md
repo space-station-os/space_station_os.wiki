@@ -126,31 +126,42 @@ Once the changes are ready for review, remove the [WIP] tag and update the descr
 
 ## 4. Testing Standards
 
-SSOS is currently in a proof-of-concept phase. While automated testing and CI are not yet fully established, contributors are encouraged to manually validate functionality and document their results.
+SSOS is currently in a proof-of-concept phase. Automated testing and CI are under gradual adoption, but we prioritize keeping the development flow lightweight and accessible. At this stage, contributors are not blocked by failing tests.
 
 ### 4.1 Unit Testing
 
-- Frameworks like `pytest` or `Google Test` are optional +)
-- Manual testing or log-based verification is acceptable
-- Code should be structured in a modular and testable way
-- C++ logic may use `gtest` for isolated functions
-- ROS 2 users may prefer `launch_test`, `pytest` with `rclpy`, or `NodeTester`
-
-    +) While automated testing is currently optional, contributors are strongly encouraged to include automated tests for any new functionality. In future phases, automated testing will become mandatory for core packages. 
+- Frameworks like **pytest** or **Google Test** may be used, but are optional.
+- Manual testing or log-based verification is acceptable during v0.8.x.
+- Code should be structured in a modular and testable way.
+- C++ logic may use **gtest** for isolated functions.
+- ROS 2 users may prefer **launch_test**, **pytest with rclpy**, or **NodeTester**.
 
 ### 4.2 Integration and System Testing
 
 - ROS nodes and hardware code should be validated using:
-  - Simulation
-  - `launch_test`
-  - Manual procedures
-- Cover full use-case behavior and edge conditions
+  - **Simulation**
+  - **launch_test**
+  - **Manual procedures**
+- Contributors are encouraged to cover representative use-case behavior, but no strict enforcement exists during v0.8.x.
 
 ### 4.3 CI Integration
 
-- GitHub Actions or other CI systems do not run tests unless explicitly configured
-- Test automation will be added as the project matures
-- For now, describe how you tested your code when submitting a PR
+- GitHub Actions runs `colcon build` (required) and `colcon test` (non-blocking).  
+
+**Policy for v0.8.x:**
+- Build must succeed in CI.
+- Tests are executed automatically but are **non-blocking**; failures will not prevent merging.
+- Maintainers may fix broken tests opportunistically when noticed.
+
+**Policy for v0.9.x and beyond:**
+- We will revisit stricter enforcement of tests once the project matures.
+- Core packages may then require smoke tests or full test suites.
+
+### 4.4 Contributor Guidelines
+
+- When submitting a PR, please describe briefly how you validated your code (manual test, simulation run, or automated test if available).
+- Contributors are welcome to add tests, but it is not mandatory in v0.8.x.
+- Keep in mind that future versions (v0.9.x and beyond) may enforce stricter requirements.
 
 ---
 
