@@ -297,7 +297,7 @@ You can observe real-time spacecraft orientation, torque vectors, and thruster a
 * **Curtis, H. D.** *Orbital Mechanics for Engineering Students.* Elsevier, 2021.
 * **NASA JSC.** *ISS GNC Overview Manual,* 2020.
 * **NASA NESC Academy:** [[Spacecraft Attitude Control Fundamentals](https://nescacademy.nasa.gov/video/a7a5f8a39011410a86c1124231358ab31d)](https://nescacademy.nasa.gov/video/a7a5f8a39011410a86c1124231358ab31d)
-* **NASA GNC DOCUMENTATION: https://www.nasa.gov/smallsat-institute/sst-soa/guidance-navigation-and-control/
+* **NASA GNC State-of-Art documentation:**  https://www.nasa.gov/smallsat-institute/sst-soa/guidance-navigation-and-control/
 * Internal documentation: see the `research/` folder in this package for derivations, control design notes, and verification results.
 
 ---
