@@ -8,8 +8,6 @@ Welcome to the **Space Station OS (SSOS)** Wiki — your starting point for unde
 
 SSOS treats the space station as both a smart habitat and a robotic system. It unifies the development, simulation, and real-time control of subsystems such as life support, guidance and navigation, power, thermal control, communication, and ground operations.
 
-Visit our official website for a detailed overview: [https://spacestationos.com](https://spacestationos.com)
-
 ---
 
 ## 1. About Space Station OS
