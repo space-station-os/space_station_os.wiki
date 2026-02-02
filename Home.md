@@ -47,7 +47,7 @@ Handles spacecraft attitude and trajectory control. Includes control loops, feed
 
 ---
 
-### **[EPS – Electrical Power System](#)**  
+### **[EPS – Electrical Power System](https://github.com/space-station-os/space_station_os/wiki/EPS)**  
 Simulates solar energy collection, power distribution, and system-level load balancing.
 
 → Explore how EPS manages charging cycles and subsystem energy demands.
