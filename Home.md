@@ -40,7 +40,7 @@ Each subsystem has its own documentation page, including architecture, interface
 
 ---
 
-### **[GNC – Guidance, Navigation & Control](#)**  
+### **[GNC – Guidance, Navigation & Control](https://github.com/space-station-os/space_station_os/wiki/GNC)**  
 Handles spacecraft attitude and trajectory control. Includes control loops, feedback estimation, and RViz-based visualization.
 
 → Learn how GNC maintains orientation and responds to dynamic events.
