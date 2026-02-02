@@ -61,7 +61,7 @@ Models crew-relevant systems like air revitalization, oxygen generation, and wat
 
 ---
 
-### **[Ground Station](#)**  
+### **[Ground Station](https://github.com/space-station-os/space_station_os/wiki/Ground-Station)**  
 Acts as a mission control interface for sending commands and receiving telemetry.
 
 → See how the Ground Station GUI supports operations and testing from a ground perspective.
