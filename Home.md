@@ -54,7 +54,7 @@ Simulates solar energy collection, power distribution, and system-level load bal
 
 ---
 
-### **[ECLSS – Environmental Control & Life Support](#)**  
+### **[ECLSS – Environmental Control & Life Support](https://github.com/space-station-os/space_station_os/wiki/ECLSS)**  
 Models crew-relevant systems like air revitalization, oxygen generation, and water recovery.
 
 → Simulate real-time crew interaction using the `HumanSimGui` interface.
