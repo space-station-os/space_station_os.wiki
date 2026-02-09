@@ -43,7 +43,7 @@ This strategy allows SSOS to remain technically productive, architecturally cohe
 
 SSOS follows a phased, capability-driven roadmap toward flight-relevant autonomy, while explicitly acknowledging the uncertainty and limited controllability of near-term flight opportunities. Rather than gating progress on flight access, the project prioritizes simulation-first development and system-level demonstrations that can later be adapted to concrete missions.
 
-<img width="1280" height="720" alt="SpaceStationOS_RM_20260209" src="https://github.com/user-attachments/assets/fed31f9f-9c0d-4288-b1a5-1ae267fe5790" />
+<img alt="SpaceStationOS_RM_20260209" src="https://github.com/user-attachments/assets/fed31f9f-9c0d-4288-b1a5-1ae267fe5790" style="max-width: 100%; height: auto;"/>
 
 #### Phase 1: Foundation and Readiness (2024–2025)
 
