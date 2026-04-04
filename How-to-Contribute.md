@@ -87,12 +87,12 @@ E. **Done**
 ### 2.2 Issue Writing Guidelines
 
 All new features should start with a use case and acceptance criteria (Bug reports may be exempt from full story structure). 
+
 The issues should include:
 - **User Story**: Explain the context, background, and user need.
 - **Acceptance Criteria**: Define the specific conditions that mark the issue as complete.
 
-- For feature requests, state use cases, assumptions, interfaces, and dependencies.
-- When possible, include verification/validation metrics.
+See https://github.com/space-station-os/space_station_os/wiki/Coding-Rules for details.
 
 ---
 
