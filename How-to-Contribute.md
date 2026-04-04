@@ -109,13 +109,18 @@ Space Station OS is currently being developed using ROS 2 as its integration fra
 - Comment complex logic
 - Provide docstrings or header comments for all functions
 
-### 3.2 Version Control Practices
+### 3.2 Coding Rules
+
+See https://github.com/space-station-os/space_station_os/wiki/Coding-Rules for details.
+
+
+### 3.3 Version Control Practices
 
 - Use branches for all development
 - Base all changes on a tracked GitHub issue
 - Refer to the central backlog for tracking and coordination
 
-### 3.3 Using the [WIP] Tag for Incomplete Pull Requests
+### 3.4 Using the [WIP] Tag for Incomplete Pull Requests
 
 - If your pull request is not yet ready for review or merging, please indicate this by adding the [WIP] tag at the beginning of the pull request title.
 This helps reviewers avoid starting a review before the work is complete, and makes it clear that the PR is still in progress.
