@@ -171,12 +171,12 @@ We hold a bi-weekly SSOS Technical Meeting to discuss current development and ro
 
 ### 5.1 Schedule
 
--　12am (midnight) – 1am **JST** every other Tuesday / 3pm – 4pm **UTC** every other Monday
+-　12am (midnight) – 0:45am **JST** every other Tuesday / 3pm – 3:45pm **UTC** every other Monday
 
 ### 5.2 Participation
 
-- Google Meet link: https://meet.google.com/itu-kfgd-hee  
-  *(Joining requires approval)*
+- Google Meet link: Video call link: https://meet.google.com/mqi-hmzx-jir
+  *(Joining does not require approval)*
 - Open to all contributors regardless of experience
 - Please contact us to confirm the next meeting date
 
